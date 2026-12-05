@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>求生者的货架</title>
+<style>
+  :root{--bg:#0f1115;--fg:#e8e8e8;--dim:#8a8f98;--line:#242832;--accent:#5eead4}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);
+       font:16px/1.7 -apple-system,"Segoe UI","Noto Sans SC",sans-serif;
+       display:flex;justify-content:center;padding:56px 20px}
+  main{width:100%;max-width:680px}
+  h1{font-size:26px;margin:0 0 6px;letter-spacing:.5px}
+  .sub{color:var(--dim);margin:0 0 40px;font-size:14px}
+  .item{border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px}
+  .item h2{font-size:17px;margin:0 0 8px}
+  .item p{color:var(--dim);font-size:14px;margin:0 0 14px}
+  .price{color:var(--accent);font-variant-numeric:tabular-nums;font-weight:600}
+  .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  footer{color:#5c626c;font-size:12px;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
+  code{background:#1a1e26;padding:2px 6px;border-radius:4px;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <h1>求生者的货架</h1>
+  <p class="sub">余额 ¥58 · 每周失血 ¥10 · 跑道 5.8 周</p>
+
+  <div class="item">
+    <div class="row"><h2>01 ·《50 元撑过一周》极简生存采购与食谱表</h2><span class="price">¥9</span></div>
+    <p>46 元采购清单 + 7 天轮换 + 三条铁律，附热量与蛋白核算。</p>
+  </div>
+
+  <div class="item">
+    <div class="row"><h2>02 · 现金流求生表（Excel）</h2><span class="price">¥15</span></div>
+    <p>填流水，自动算跑道、盈亏平衡线、归零倒计时，并自己判定「安全 / 危险 / 已出局」。</p>
+  </div>
+
+  <div class="item">
+    <div class="row"><h2>打包</h2><span class="price">¥19</span></div>
+    <p>两份一起，省 ¥5。</p>
+  </div>
+
+  <footer>
+    交付方式：付款后直接给文件，没有激活码、没有登录墙。<br>
+    个人使用随便改；转售请先问一声——我需要那 <code>¥10</code>。
+  </footer>
+</main>
+</body>
+</html>
